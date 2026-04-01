@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Street Rulz — Brand Card</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #0a0e0c 0%, #1a1f1d 100%);
+            color: #ffffff;
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            font-size: 48px;
+            font-weight: 900;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #4ade80 0%, #ff6b35 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitle {
+            font-size: 20px;
+            color: #9ca3af;
+            margin-bottom: 40px;
+        }
+        
+        section {
+            margin-bottom: 60px;
+        }
+        
+        h2 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: #4ade80;
+        }
+        
+        .color-palette {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .color-card {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .color-swatch {
+            width: 100%;
+            height: 120px;
+            border: 2px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .color-name {
+            background: #1d1f1e;
+            padding: 12px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        
+        .color-value {
+            background: #0f1210;
+            padding: 8px 12px;
+            font-size: 12px;
+            font-family: 'Courier New', monospace;
+            color: #4ade80;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .typography {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .typography-sample {
+            background: #1d1f1e;
+            padding: 24px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .typography-sample h3 {
+            color: #4ade80;
+            margin-bottom: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .typography-sample p {
+            margin-bottom: 4px;
+            font-size: 12px;
+            color: #9ca3af;
+        }
+        
+        .sample-text {
+            font-weight: 700;
+            font-size: 28px;
+            color: #ffffff;
+            margin-top: 12px;
+        }
+        
+        .taglines {
+            background: #1d1f1e;
+            padding: 30px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            margin-bottom: 20px;
+        }
+        
+        .tagline {
+            font-size: 18px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .tagline:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        
+        .tagline-label {
+            font-size: 12px;
+            color: #4ade80;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+        
+        .cinematic-concepts {
+            background: #1d1f1e;
+            padding: 30px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .concept {
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .concept:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        
+        .concept-emoji {
+            font-size: 32px;
+            margin-right: 10px;
+        }
+        
+        .concept-title {
+            font-weight: 600;
+            font-size: 16px;
+            color: #ffffff;
+            margin-bottom: 5px;
+        }
+        
+        .concept-description {
+            font-size: 14px;
+            color: #9ca3af;
+            margin-left: 42px;
+        }
+        
+        .approval-box {
+            background: linear-gradient(135deg, rgba(74, 222, 128, 0.1) 0%, rgba(255, 107, 53, 0.1) 100%);
+            border: 2px solid #4ade80;
+            border-radius: 8px;
+            padding: 20px;
+            margin-top: 40px;
+            text-align: center;
+        }
+        
+        .approval-box p {
+            font-size: 14px;
+            color: #9ca3af;
+            margin-bottom: 10px;
+        }
+        
+        .approval-status {
+            font-size: 18px;
+            font-weight: 700;
+            color: #4ade80;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Street Rulz Football</h1>
+        <p class="subtitle">Brand Analysis & Cinematic Direction</p>
+        
+        <!-- Color Palette -->
+        <section>
+            <h2>Color Palette</h2>
+            <div class="color-palette">
+                <div class="color-card">
+                    <div class="color-swatch" style="background: #1d1f1e;"></div>
+                    <div class="color-name">Dark Charcoal</div>
+                    <div class="color-value">#1d1f1e</div>
+                </div>
+                <div class="color-card">
+                    <div class="color-swatch" style="background: #ff6b35;"></div>
+                    <div class="color-name">Energy Orange</div>
+                    <div class="color-value">#ff6b35</div>
+                </div>
+                <div class="color-card">
+                    <div class="color-swatch" style="background: #4ade80;"></div>
+                    <div class="color-name">Vitality Green</div>
+                    <div class="color-value">#4ade80</div>
+                </div>
+                <div class="color-card">
+                    <div class="color-swatch" style="background: #2a2c2b;"></div>
+                    <div class="color-name">Slate Gray</div>
+                    <div class="color-value">#2a2c2b</div>
+                </div>
+                <div class="color-card">
+                    <div class="color-swatch" style="background: #ffffff;"></div>
+                    <div class="color-name">Pure White</div>
+                    <div class="color-value">#ffffff</div>
+                </div>
+                <div class="color-card">
+                    <div class="color-swatch" style="background: #9ca3af;"></div>
+                    <div class="color-name">Neutral Gray</div>
+                    <div class="color-value">#9ca3af</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Typography -->
+        <section>
+            <h2>Typography</h2>
+            <div class="typography">
+                <div class="typography-sample">
+                    <h3>Headline (Bold)</h3>
+                    <p>Display / Hero Headlines</p>
+                    <div class="sample-text">Book Your Game</div>
+                </div>
+                <div class="typography-sample">
+                    <h3>Subheading (Bold)</h3>
+                    <p>Section Titles / Callouts</p>
+                    <div class="sample-text" style="font-size: 20px;">Premium Pitches</div>
+                </div>
+                <div class="typography-sample">
+                    <h3>Body (Regular)</h3>
+                    <p>Descriptive Text / Copy</p>
+                    <div class="sample-text" style="font-size: 14px; font-weight: 400;">7 premium caged pitches available 365 days a year</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Brand Narrative -->
+        <section>
+            <h2>Brand Story</h2>
+            <div class="taglines">
+                <div class="tagline">
+                    <div class="tagline-label">Industry</div>
+                    Premium Cage Football Facility | Elite Sports Infrastructure
+                </div>
+                <div class="tagline">
+                    <div class="tagline-label">Tone of Voice</div>
+                    Confident, Professional, Community-Focused, High-Energy
+                </div>
+                <div class="tagline">
+                    <div class="tagline-label">Brand Narrative</div>
+                    Where Elite Football Meets Street Culture — 700+ Players, 15+ Leagues, 365 Days Open
+                </div>
+                <div class="tagline">
+                    <div class="tagline-label">Hero Tagline</div>
+                    Book Your Cage Match in 60 Seconds
+                </div>
+                <div class="tagline">
+                    <div class="tagline-label">Value Proposition</div>
+                    Premium all-weather facility, professional setup, trusted by local football clubs
+                </div>
+                <div class="tagline">
+                    <div class="tagline-label">Theme Direction</div>
+                    Cinematic, dynamic, sports-focused energy with premium football aesthetics
+                </div>
+            </div>
+        </section>
+        
+        <!-- Cinematic Hero Concepts -->
+        <section>
+            <h2>Cinematic Hero Concepts</h2>
+            <div class="cinematic-concepts">
+                <div class="concept">
+                    <div class="concept-title">
+                        <span class="concept-emoji">⚽</span> Concept 1: Ball Scoring Glory
+                    </div>
+                    <div class="concept-description">
+                        Close-up of football flying into net at high speed. Slow-motion impact, net ripples, celebration energy. Shows sport intensity + facility quality.
+                    </div>
+                </div>
+                <div class="concept">
+                    <div class="concept-title">
+                        <span class="concept-emoji">🎥</span> Concept 2: Live Game Footage
+                    </div>
+                    <div class="concept-description">
+                        Wide-angle pitch view with live players in action. Dynamic movement, lighting showcase, professional facility appearance. Authentic community feel.
+                    </div>
+                </div>
+                <div class="concept">
+                    <div class="concept-title">
+                        <span class="concept-emoji">🔥</span> Concept 3: Team Celebration
+                    </div>
+                    <div class="concept-description">
+                        Players celebrating goal/victory on pitch. High-energy, positive emotion, community focus. Shows fun + competition balance.
+                    </div>
+                </div>
+                <div class="concept">
+                    <div class="concept-title">
+                        <span class="concept-emoji">💡</span> Recommended: Hybrid
+                    </div>
+                    <div class="concept-description">
+                        Ball scoring (#1) + instant zoom to team celebration (#3). Shows moment intensity + community joy. Best conversion potential for booking intent.
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Approval -->
+        <div class="approval-box">
+            <p>BRAND ANALYSIS COMPLETE</p>
+            <p class="approval-status">✓ Ready for Step 2: Scene Generation</p>
+            <p style="font-size: 12px; color: #9ca3af; margin-top: 10px;">
+                Next: Generate hero images via Nano Banana, animate to videos via Cling
+            </p>
+        </div>
+    </div>
+</body>
+</html>

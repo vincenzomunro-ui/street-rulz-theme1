@@ -1,0 +1,332 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "header": {
+      "type": "page-header",
+      "settings": {
+        "background_image": "shopify://shop_images/yes.jpg",
+        "show_logo": false,
+        "heading": "Book a Pitch",
+        "subheading": "Book one of our 7 premium caged pitches. Perfect for casual games with mates. Balls and bibs supplied"
+      }
+    },
+    "pitch-select": {
+      "type": "pitch-selection",
+      "blocks": {
+        "5aside": {
+          "type": "pitch_option",
+          "settings": {
+            "icon": "",
+            "title": "5-a-Side Pitches",
+            "badge": "MOST POPULAR",
+            "highlighted": true,
+            "description": "Perfect for smaller teams and casual kicks. Fast paced action in our premium caged pitches",
+            "feature_1": "Ideal for 5-12 players",
+            "feature_2": "6x 5-a-Side pitches available",
+            "feature_3": "Fast paced",
+            "feature_4": "Balls & bibs supplied (if required)",
+            "price_label_1": "Weekday (8am-4pm)",
+            "price_value_1": "$110/hr",
+            "price_label_2": "Weekday Peak (4pm-10pm)",
+            "price_value_2": "$140/hr",
+            "price_label_3": "Weekend (All Day)",
+            "price_value_3": "$110/hr",
+            "cta_text": "Book 5-a-Side",
+            "cta_link": "#booking-calendar-5aside"
+          }
+        },
+        "7aside": {
+          "type": "pitch_option",
+          "settings": {
+            "icon": "",
+            "title": "7-a-Side Pitch",
+            "badge": "",
+            "highlighted": false,
+            "description": "Ideal for larger teams. Our biggest pitch for the ultimate game",
+            "feature_1": "Ideal for 10-18 players",
+            "feature_2": "Full size 7-a-side pitch",
+            "feature_3": "53% larger then our 5-a-Side",
+            "feature_4": "Balls & bibs supplied",
+            "price_label_1": "Weekday",
+            "price_value_1": "$150/hr",
+            "price_label_2": "Weekday Peak (4pm-10pm)",
+            "price_value_2": "$190/hr",
+            "price_label_3": "Weekend",
+            "price_value_3": "$180/hr",
+            "cta_text": "Book 7-a-Side",
+            "cta_link": "#booking-calendar-7aside"
+          }
+        }
+      },
+      "block_order": [
+        "5aside",
+        "7aside"
+      ],
+      "settings": {
+        "label": "CHOOSE YOUR PITCH",
+        "heading": "Select Your Pitch Size",
+        "subheading": "Choose between our 6x 5-a-side or 1x 7-a-side pitches, then pick your time slot",
+        "note": "All pitches are floodlit, enclosed, and all-weather. Unlimited players per booking."
+      }
+    },
+    "timeslots": {
+      "type": "time-slots",
+      "blocks": {
+        "30min": {
+          "type": "slot",
+          "settings": {
+            "duration": "30 Minutes",
+            "title": "Quick Kick",
+            "badge": "",
+            "highlighted": false,
+            "description": "Perfect for a fast warm-up or training session",
+            "price": "From $55"
+          }
+        },
+        "60min": {
+          "type": "slot",
+          "settings": {
+            "duration": "60 Minutes",
+            "title": "Standard Game",
+            "badge": "POPULAR",
+            "highlighted": true,
+            "description": "The most popular option. Enough time for a proper session",
+            "price": "From $110"
+          }
+        },
+        "90min": {
+          "type": "slot",
+          "settings": {
+            "duration": "90 Minutes",
+            "title": "Extended Play",
+            "badge": "",
+            "highlighted": false,
+            "description": "Extra time for multiple games or a tournament-style session",
+            "price": "From $165"
+          }
+        },
+        "120min": {
+          "type": "slot",
+          "settings": {
+            "duration": "120 Minutes",
+            "title": "Full Session",
+            "badge": "",
+            "highlighted": false,
+            "description": "The ultimate session. Great for events, team training, or all-day fun",
+            "price": "From $220"
+          }
+        }
+      },
+      "block_order": [
+        "30min",
+        "60min",
+        "90min",
+        "120min"
+      ],
+      "settings": {
+        "label": "FLEXIBLE BOOKING",
+        "heading": "Choose Your Session Length",
+        "subheading": "Book the time that suits your game",
+        "note": "Prices shown are for 5-a-side weekday off-peak. Peak and 7-a-side rates may vary."
+      }
+    },
+    "bookinginfo": {
+      "type": "booking-info",
+      "blocks": {
+        "b1": {
+          "type": "info_item",
+          "settings": {
+            "icon": "",
+            "title": "Balls Supplied",
+            "description": "Quality match balls provided for every session"
+          }
+        },
+        "b2": {
+          "type": "info_item",
+          "settings": {
+            "icon": "",
+            "title": "Bibs Included",
+            "description": "Team bibs so you can sort out the sides"
+          }
+        },
+        "b3": {
+          "type": "info_item",
+          "settings": {
+            "icon": "",
+            "title": "Floodlit Pitches",
+            "description": "All pitches are floodlit for evening games"
+          }
+        },
+        "b4": {
+          "type": "info_item",
+          "settings": {
+            "icon": "",
+            "title": "All-Weather",
+            "description": "Caged pitches - play rain, or shine"
+          }
+        },
+        "b5": {
+          "type": "info_item",
+          "settings": {
+            "icon": "",
+            "title": "Unlimited Players",
+            "description": "Bring as many mates as you want. No per-player fees"
+          }
+        },
+        "b6": {
+          "type": "info_item",
+          "settings": {
+            "icon": "",
+            "title": "Free Parking",
+            "description": "Plenty of free parking right at the venue"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5",
+        "b6"
+      ],
+      "settings": {
+        "label": "INCLUDED WITH EVERY BOOKING",
+        "heading": "What You Get",
+        "bg_color": "#181a19",
+        "text_color": "",
+        "card_color": "#2b2b2b"
+      }
+    },
+    "calendar5": {
+      "type": "cowlendar-5aside",
+      "settings": {
+        "label": "BOOK NOW",
+        "heading": "5-a-Side Pitch Booking",
+        "subheading": "Select your preferred date and time below. All bookings include balls and bibs.",
+        "note": "All pitch bookings must be paid in full at the time of booking. We do not hold, reserve, or secure pitches without payment.",
+        "bg_color": "",
+        "text_color": "",
+        "card_color": ""
+      }
+    },
+    "calendar7": {
+      "type": "cowlendar-7aside",
+      "settings": {
+        "label": "BOOK NOW",
+        "heading": "7-a-Side Pitch Booking",
+        "subheading": "Select your preferred date and time below. All bookings include balls and bibs.",
+        "note": "All pitch bookings must be paid in full at the time of booking. We do not hold, reserve, or secure pitches without payment.",
+        "bg_color": "",
+        "text_color": "",
+        "card_color": ""
+      }
+    },
+    "howitworks": {
+      "type": "how-it-works",
+      "blocks": {
+        "s1": {
+          "type": "step",
+          "settings": {
+            "title": "Pick Your Pitch & Time",
+            "description": "Choose 5-a-side or 7-a-side, select your date and time slot above."
+          }
+        },
+        "s2": {
+          "type": "step",
+          "settings": {
+            "title": "Pay & Confirm",
+            "description": "Complete payment online. Your pitch is instantly confirmed."
+          }
+        },
+        "s3": {
+          "type": "step",
+          "settings": {
+            "title": "Rock Up & Play",
+            "description": "Bring your mates to 40 Andrews Rd, Tallebudgera. We supply balls and bibs."
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "disabled": true,
+      "settings": {
+        "label": "HOW IT WORKS",
+        "heading": "Book in 60 Seconds",
+        "subheading": "Getting on the pitch is easy.",
+        "bg_color": "#181a19",
+        "text_color": "",
+        "card_color": "#2b2b2b"
+      }
+    },
+    "cta": {
+      "type": "cta-banner",
+      "settings": {
+        "heading": "Need Help Booking?",
+        "subheading": "Call us or send a message and we will sort it out for you.",
+        "cta1_text": "Call 0412 766 696",
+        "cta1_link": "tel:+61412766696",
+        "cta2_text": "Contact Us",
+        "cta2_link": "/pages/contact",
+        "bg_color": "#181a19",
+        "text_color": "",
+        "card_color": "#2b2b2b"
+      }
+    },
+    "1773007068a17cea84": {
+      "type": "apps",
+      "blocks": {
+        "google_reviews_google_carousel_one_UNYC69": {
+          "type": "shopify://apps/google-reviews/blocks/google-carousel-one/4eeaae1c-902b-481c-bec5-3f32291a58d5",
+          "settings": {
+            "rank": "1",
+            "photo_size": "large",
+            "auto_scroll": true,
+            "auto_scroll_interval": 3,
+            "rating": true,
+            "submit_review_button": true,
+            "business_info": true,
+            "review_photo": true,
+            "review_card_shadow": false,
+            "corner_radius": 20,
+            "star_color": "#f6ab00",
+            "review_card_background": "#181a19",
+            "content_color": "#fdfdfd",
+            "name_color": "#fdfdfd",
+            "date_color": "#7a7a7a",
+            "more_color": "#1a73e8",
+            "submit_button_background_color": "#0084ff",
+            "submit_button_text": "#ffffff",
+            "business_info_color": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "google_reviews_google_carousel_one_UNYC69"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "header",
+    "pitch-select",
+    "timeslots",
+    "bookinginfo",
+    "calendar5",
+    "calendar7",
+    "howitworks",
+    "cta",
+    "1773007068a17cea84"
+  ]
+}
